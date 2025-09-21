@@ -84,11 +84,14 @@ public class PvPManager implements Listener {
 		}
 
 		// Set lore with hex color support
-		List<String> lore = itemsConfig.getStringList("gear." + name + ".description");
-		if (lore != null && !lore.isEmpty()) {
-			String to =ConfigColorUtil.colorize(lore.toString());
-			meta.setLore(Collections.singletonList(to));
-		}
+List<String> lore = this.itemsConfig.getStringList("gear." + name + ".description");
+                if (lore != null && !lore.isEmpty()) {
+                    List<String> parsedLore = new ArrayList<>();
+                    for (String loreLine : lore) {
+                        parsedLore.add(ConfigColorUtil.colorize(loreLine));
+                    }
+                    meta.setLore(parsedLore);
+                }
 
 		// Apply enchantments
 		List<String> enchants = itemsConfig.getStringList("gear." + name + ".enchantments");
