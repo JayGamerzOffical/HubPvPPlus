@@ -1,5 +1,4 @@
 # **HubPvPPlus**
-![hub pvp plus free download](https://cdn.modrinth.com/data/cached_images/2493e12494fcca1f7f9401576ff7b889a6362b12_0.webp)
 ### HubPvPPlus is a light weight, customizable plugin designed to enhance the hub experience of Minecraft servers by enabling PvP combat using a special magic sword.
 #### Created by **Contact For Hire [JAY GAMERZ](https://www.fiverr.com/jay_gamerz) and [KANAIYA](https://www.youtube.com/@kanhaiyaswagger.)**, this plugin allows players to easily toggle PvP in the lobby or Hub.
 
