@@ -31,7 +31,6 @@ Default: true
 HubPvPPlus natively supports Minecraftrom 1.8 to 1.21  While it may work on earlier versions, support is not guaranteed for them.
 # 📽️ YouTube Channel
 ### [Kanaiya](https://www.youtube.com/@kanhaiyaswagger.)
-[![YouTube Video](https://img.youtube.com/vi/yXALpKfq6hk/0.jpg)](https://www.youtube.com/watch?v=yXALpKfq6hk)
 
 # SCREENSHOTS
 
